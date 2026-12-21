@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Check answer-sheet item coverage; every answered item must contain text."""
+import stdio_utils  # noqa: F401
 import re
 import sys
 from pathlib import Path

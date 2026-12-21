@@ -1,4 +1,5 @@
 """Append canonical tutor events to the profile data directory."""
+import stdio_utils  # noqa: F401
 import argparse
 import json
 import os

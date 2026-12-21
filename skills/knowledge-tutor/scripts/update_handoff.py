@@ -1,4 +1,5 @@
 """Atomically update the profile's session handoff file."""
+import stdio_utils  # noqa: F401
 import argparse
 import json
 import os

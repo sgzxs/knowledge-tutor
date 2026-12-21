@@ -1,4 +1,5 @@
 """Profile-driven ledger tally and active due-date scan."""
+import stdio_utils  # noqa: F401
 import argparse
 import json
 import re

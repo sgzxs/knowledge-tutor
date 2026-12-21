@@ -1,4 +1,5 @@
 """Profile-driven learner state validation."""
+import stdio_utils  # noqa: F401
 import argparse
 import json
 import re

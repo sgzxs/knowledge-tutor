@@ -1,4 +1,5 @@
 """Validate a knowledge-tutor profile without third-party dependencies."""
+import stdio_utils  # noqa: F401
 import argparse
 import json
 import re

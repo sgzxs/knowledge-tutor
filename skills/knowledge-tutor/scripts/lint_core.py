@@ -1,4 +1,5 @@
 """Lint the portable core for absolute paths and domain-specific terms."""
+import stdio_utils  # noqa: F401
 import argparse
 import re
 import sys

@@ -1,4 +1,5 @@
 """Audit canonical visible-turn events; no harness-specific log parsing."""
+import stdio_utils  # noqa: F401
 import argparse
 import json
 import re

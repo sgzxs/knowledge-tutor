@@ -1,4 +1,5 @@
 """Audit canonical tool-call events; no harness-specific session parsing."""
+import stdio_utils  # noqa: F401
 import argparse
 import json
 import sys
