@@ -1,0 +1,35 @@
+# Local learner and domain data
+/.tutor/
+/knowledge/
+/retrieval-index/
+/evaluation-runs/
+*.pdf
+*.epub
+*.index
+
+# Local profiles and state outside examples
+profile.local.json
+*.local.json
+**/events/*.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

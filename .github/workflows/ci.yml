@@ -1,0 +1,31 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  core:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.10", "3.11", "3.12"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit tests
+        run: python -m unittest discover -s skills/knowledge-tutor/scripts -p "test_*.py" -v
+      - name: Portability lint
+        run: python skills/knowledge-tutor/scripts/lint_core.py skills/knowledge-tutor
+      - name: Validate minimal profile
+        run: python skills/knowledge-tutor/scripts/validate_profile.py examples/minimal/.tutor/profile.json --check-paths
+      - name: Validate state and handoff
+        run: python skills/knowledge-tutor/scripts/state_check.py examples/minimal/.tutor/profile.json
+      - name: Tally ledgers
+        run: python skills/knowledge-tutor/scripts/ledger_tally.py examples/minimal/.tutor/profile.json
+      - name: Mode audit self-test
+        run: python skills/knowledge-tutor/scripts/mode_audit.py examples/minimal/.tutor/profile.json --self-test

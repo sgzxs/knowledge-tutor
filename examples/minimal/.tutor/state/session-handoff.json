@@ -1,0 +1,7 @@
+{
+  "updated_at": "2026-12-21",
+  "topic": "示例概念",
+  "completed": ["初始化学习环境"],
+  "pending_question": "示例概念依赖什么前置?",
+  "next": "回答后继续示例推导"
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "domain": "example",
+  "project_root": "..",
+  "data_root": ".",
+  "learning": {
+    "goal": "理解示例主题并能解释其机制",
+    "level": "初学",
+    "session_mode": "lesson"
+  },
+  "knowledge_base": {
+    "user_label": "知识库",
+    "status": "declined",
+    "source_mode": "direct_files",
+    "materials": ["materials/source.md"]
+  },
+  "library": {
+    "root": "materials",
+    "source_kinds": ["原始来源", "推导", "待核"]
+  },
+  "state": {
+    "card": ".tutor/state/student-state.md",
+    "handoff": ".tutor/state/session-handoff.json",
+    "ledgers": {
+      "library": ".tutor/state/library-gaps.md",
+      "learner": ".tutor/state/learner-gaps.md",
+      "borrowed": ".tutor/state/borrowed.md"
+    },
+    "levels": ["未讲", "讲过未测", "复述级", "迁移级", "open 断点", "前借未销"],
+    "active_states": ["open", "remediating", "未销", "观察中"],
+    "freshness_days": 14,
+    "mastery": {
+      "header_keyword": "等级",
+      "node_column": 0,
+      "level_column": 1,
+      "evidence_column": 2,
+      "key_regex": "(C|F|O):[^\\s,;、]+"
+    }
+  },
+  "diagnosis": {
+    "types": ["术语缺失", "懂名不懂义", "前置链缺失", "条件混淆", "表示或换算困难"],
+    "evidence_markers": ["题", "换壳", "独立", "复测", "验证", "答对", "通过", "原话"]
+  },
+  "teaching": {
+    "core_questions": ["它依赖什么", "它如何起作用", "何时不适用"],
+    "term_order": ["可感受锚点", "一句白话", "量级与单位", "定义式", "依赖与适用条件"],
+    "question_modes": ["前置", "换壳", "复述", "迁移"]
+  },
+  "event_log": {
+    "enabled": true,
+    "directory": ".tutor/events",
+    "store_student_text": true,
+    "store_tool_results": false,
+    "retention_days": 30
+  },
+  "internal_labels": ["open", "closed"],
+  "visuals": {
+    "triggers": ["空间", "过程", "多变量耦合"],
+    "max_per_round": 1
+  },
+  "evaluation": {
+    "budget": 35,
+    "concepts": ["示例概念"],
+    "terms": ["示例概念"],
+    "meta_words": ["台账", "覆盖率", "评级", "状态卡"],
+    "anchor_words": ["就是", "指的是", "单位", "比如", "相当于"]
+  }
+}
